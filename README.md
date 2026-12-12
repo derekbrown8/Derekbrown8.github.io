@@ -2,6 +2,18 @@
 
 Computer Science and Mathematics · Southern Methodist University
 
+## High-frequency trading systems in C++20
+
+[Explore all three projects](hft/) · [Run the tests](hft/tests/main.cpp) · [Benchmark data](hft/benchmarks.csv)
+
+| Project | What it demonstrates |
+|---|---|
+| [Limit order book](hft/matching-engine/) | Price-time priority, partial fills, cancellation and randomized testing against a reference model |
+| [Market data queue](hft/market-data/) | Atomic synchronization, cache alignment and latency measurement against a mutex baseline |
+| [Market-making simulator](hft/market-making/) | How quote delay and inventory controls affect simulated fills, drawdown and profit on synthetic events |
+
+## Mathematics and data science
+
 These five projects explore how model choices affect the answers we get from data. Each notebook includes the code, figures and results from a complete run. Open a project to see the question, findings and data requirements.
 
 | Project | Main result | Data |

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 486" width="960" height="486" role="img" aria-labelledby="title desc">
+<title id="title">Net ticks versus quote delay</title>
+<desc id="desc">Both strategies are positive at zero delay and negative with a delay of one, five or ten events.</desc>
+<rect width="960" height="486" fill="#fafbf9"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#18303c">
+<text x="38" y="43" font-size="26" font-weight="bold">One event of delay erased both strategies’ gains</text>
+<text x="38" y="73" font-size="16" fill="#45606a">Net P&amp;L in ticks  /  100,000 synthetic events  /  seed 42</text>
+<rect x="612" y="60" width="15" height="15" rx="2" fill="#21577e"/>
+<text x="635" y="73" font-size="16">Fixed</text>
+<rect x="720" y="60" width="15" height="15" rx="2" fill="#b34b24"/>
+<text x="743" y="73" font-size="16">Inventory-aware</text>
+<path d="M100 133.0H926" stroke="#d6e0e3"/><text x="88" y="138.0" font-size="14" text-anchor="end" fill="#506973">25,000</text>
+<path d="M100 193.0H926" stroke="#415d69"/><text x="88" y="198.0" font-size="14" text-anchor="end" fill="#506973">0</text>
+<path d="M100 253.0H926" stroke="#d6e0e3"/><text x="88" y="258.0" font-size="14" text-anchor="end" fill="#506973">-25,000</text>
+<path d="M100 313.0H926" stroke="#d6e0e3"/><text x="88" y="318.0" font-size="14" text-anchor="end" fill="#506973">-50,000</text>
+<path d="M100 373.0H926" stroke="#d6e0e3"/><text x="88" y="378.0" font-size="14" text-anchor="end" fill="#506973">-75,000</text>
+<text x="200" y="450" font-size="17" font-weight="bold" text-anchor="middle">0 events</text>
+<rect x="128" y="122.34" width="66" height="70.66" fill="#21577e"/><text x="161" y="113.34" text-anchor="middle" font-size="15" font-weight="bold" fill="#21577e">29,442</text>
+<text x="408" y="450" font-size="17" font-weight="bold" text-anchor="middle">1 event</text>
+<rect x="336" y="193.00" width="66" height="38.64" fill="#21577e"/><text x="369" y="250.64" text-anchor="middle" font-size="15" font-weight="bold" fill="#21577e">-16,102</text>
+<text x="616" y="450" font-size="17" font-weight="bold" text-anchor="middle">5 events</text>
+<rect x="544" y="193.00" width="66" height="146.14" fill="#21577e"/><text x="577" y="358.14" text-anchor="middle" font-size="15" font-weight="bold" fill="#21577e">-60,892</text>
+<text x="824" y="450" font-size="17" font-weight="bold" text-anchor="middle">10 events</text>
+<rect x="752" y="193.00" width="66" height="200.76" fill="#21577e"/><text x="785" y="412.76" text-anchor="middle" font-size="15" font-weight="bold" fill="#21577e">-83,649</text>
+<rect x="206" y="129.96" width="66" height="63.04" fill="#b34b24"/><text x="239" y="120.96" text-anchor="middle" font-size="15" font-weight="bold" fill="#b34b24">26,266</text>
+<rect x="414" y="193.00" width="66" height="23.40" fill="#b34b24"/><text x="447" y="235.40" text-anchor="middle" font-size="15" font-weight="bold" fill="#b34b24">-9,752</text>
+<rect x="622" y="193.00" width="66" height="130.02" fill="#b34b24"/><text x="655" y="342.02" text-anchor="middle" font-size="15" font-weight="bold" fill="#b34b24">-54,176</text>
+<rect x="830" y="193.00" width="66" height="188.80" fill="#b34b24"/><text x="863" y="400.80" text-anchor="middle" font-size="15" font-weight="bold" fill="#b34b24">-78,665</text>
+</g></svg>

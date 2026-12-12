@@ -1,0 +1,9 @@
+policy,delay_events,fills,end_inventory,peak_abs_inventory,mean_abs_inventory,net_ticks,max_drawdown_ticks
+fixed,0,95306,-10,10,5.27,29441.70,634.45
+fixed,1,63190,-10,10,5.32,-16101.50,16643.80
+fixed,5,51559,-9,10,5.65,-60891.95,60917.55
+fixed,10,45426,-10,10,6.01,-83649.30,83659.50
+inventory,0,80966,-2,6,1.28,26265.70,60.65
+inventory,1,57201,-5,10,2.88,-9752.05,9853.50
+inventory,5,48665,-9,10,4.82,-54176.25,54190.00
+inventory,10,43224,-10,10,5.65,-78665.20,78674.65
