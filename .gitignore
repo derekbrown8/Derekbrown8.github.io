@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.zip
+*.csv
+*.sqlite*
+*.pem
+*.key
+BBC News/
+.DS_Store
+Thumbs.db
